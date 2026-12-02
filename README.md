@@ -12,7 +12,7 @@ The exercise was limited to **≈3h**, I spent about **3h30** split into short s
 * **Vue 3 + Vite + TypeScript** → fast setup, type safety.
 * **Pinia** → simple state management with clear separation of `tasks.store` and `logs.store`.
 * **Tailwind CSS + DaisyUI** → rapid prototyping with ready-to-use styled components.
-* **Vitest** → testing framework (configured, but no tests written due to time).
+* **Vitest** → unit tests, added after the timed exercise (see below).
 
 ---
 
@@ -48,7 +48,7 @@ Each task has an `id`, a `name`, a `type`, and an optional list of `subTasks`.
 ## ❌ Not implemented (time constraint)
 
 * JSON import.
-* Unit tests (Vitest config ready).
+* Unit tests. Added afterwards, outside the time limit: task creation and branching rules, and the success/failure branches of the simulation.
 * Advanced visualization (e.g. Vue Flow, Mermaid).
 
 ---
@@ -95,7 +95,7 @@ Build:
 pnpm build
 ```
 
-Tests (configured but not written):
+Tests:
 
 ```bash
 pnpm test:unit
@@ -111,5 +111,4 @@ The code is **clean and extensible** — new step types or features can be added
 With more time, I would add:
 
 * JSON import,
-* unit tests (Vitest),
 * a richer visualization with a graph library.
